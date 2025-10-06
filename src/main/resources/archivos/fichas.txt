@@ -1,0 +1,18 @@
+Cata,Coll,24,portero,FC Barcelona,13,/imagenes/13f-Cata.jpg
+Irene,Paredes,34,defensa,FC Barcelona,2,/imagenes/2f-Paredes.jpg
+Mapi,León,30,defensa,FC Barcelona,4,/imagenes/4f-Mapi.jpg
+Marta,Torrejón,35,lateral,FC Barcelona,8,/imagenes/8f-Marta.jpg
+Ona,Batlle,22,lateral,FC Barcelona,22,/imagenes/22f-Ona_batlle.jpg
+Aitana,Bonmatí,27,centrocampista,FC Barcelona,14,/imagenes/14f-Aitana.jpg
+Patri,Guijarro,27,centrocampista,FC Barcelona,12,/imagenes/12f-Patri.jpg
+Alexia,Putellas,31,centrocampista,FC Barcelona,11,/imagenes/11f-Alexia.jpg
+Salma,Paralluelo,21,extremo,FC Barcelona,7,/imagenes/7f-Paralluelo.jpg
+Claudia,Pina,24,delantero centro,FC Barcelona,9,/imagenes/9f-Pina.jpg
+Caroline,Graham,30,extremo,FC Barcelona,10,/imagenes/10f-Graham.jpg
+Gemma,Font,24,portero,FC Barcelona,1,/imagenes/1f-Gemma.jpg
+Laia,Aleixandri,25,defensa,FC Barcelona,5,/imagenes/5f-Aleixandri.jpg
+Esmee,Brugts,22,lateral,FC Barcelona,24,/imagenes/24f-Brugts.jpg
+Kika,Nazareth,22,delantero,FC Barcelona,18,/imagenes/18f-Kika.jpg
+Vicky,López,19,centrocampista,FC Barcelona,19,/imagenes/19f-Vicky.jpg
+Sydney,Joy,18,centrocampista,FC Barcelona,6,/imagenes/6f-Sydney.jpg
+Ewa,Pajor,28,delantero,FC Barcelona,17,/imagenes/17f-Pajor.jpg

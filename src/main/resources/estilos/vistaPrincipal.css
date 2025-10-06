@@ -1,0 +1,101 @@
+
+.root {
+    -fx-background-color: linear-gradient(to right bottom, #181c23, #132037, #0e234b, #12255e, #21246f);
+}
+
+/*
+.button {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-border: none;
+    -fx-text-align: center;
+    -fx-text-decoration: none;
+    -fx-display: inline-block;
+    -fx-font-size: 16px;
+    -fx-margin: 4px 2px;
+    -fx-transition-duration: 0.3s;
+    -fx-cursor: pointer;
+}
+*/
+
+#btnInsertar {
+    -fx-background-radius: 20;
+    -fx-background-color: #04AA6D;
+    -fx-text-fill: white;
+    /*-fx-border-width: 2px;
+    -fx-border-style: solid;
+    -fx-border-color: #04AA6D;*/
+}
+
+#btnModificar {
+    -fx-background-radius: 20;
+    -fx-background-color: #008CBA;
+    -fx-text-fill: white;
+    /*-fx-border-width: 2px;
+    -fx-border-style: solid;
+    -fx-border-color: #008CBA;*/
+}
+
+#btnBorrar {
+    -fx-background-radius: 20;
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    /*-fx-border-width: 2px;
+    -fx-border-style: solid;
+    -fx-border-color: #f44336;*/
+}
+
+#btnGuardar {
+    -fx-background-radius: 20;
+    -fx-background-color: #555555;
+    -fx-text-fill: white;
+    /*-fx-border-width: 2px;
+    -fx-border-style: solid;
+    -fx-border-color: #555555;*/
+}
+
+#btnPrevio {
+    -fx-background-color: #FEBE10;
+}
+
+#btnSiguiente {
+    -fx-background-color: #FEBE10;
+}
+
+#btnInsertar:hover {
+    -fx-background-color: #04AA6D;
+    -fx-opacity: 0.9;
+}
+
+#btnModificar:hover {
+    -fx-background-color: #008CBA;
+    -fx-opacity: 0.9;
+}
+
+#btnBorrar:hover {
+    -fx-background-color: #f44336;
+    -fx-opacity: 0.9;
+}
+
+#btnGuardar:hover {
+    -fx-background-color: #555555;
+    -fx-opacity: 0.9;
+}
+
+#btnPrevio:hover {
+    -fx-background-color: #FEBE10;
+    -fx-opacity: 0.9;
+}
+
+#btnSiguiente:hover {
+    -fx-background-color: #FEBE10;
+    -fx-opacity: 0.9;
+}
+
+/*
+.button {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+}
+*/

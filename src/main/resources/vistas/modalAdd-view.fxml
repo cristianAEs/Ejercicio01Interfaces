@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="320.0" prefWidth="460.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.ModalAddController">
+   <children>
+      <TextField fx:id="txtNombre" layoutX="47.0" layoutY="62.0" />
+      <TextField fx:id="txtApellidos" layoutX="254.0" layoutY="62.0" />
+      <TextField fx:id="txtEdad" layoutX="47.0" layoutY="122.0" />
+      <TextField fx:id="txtClub" layoutX="254.0" layoutY="122.0" />
+      <TextField fx:id="txtPosicion" layoutX="47.0" layoutY="182.0" />
+      <TextField fx:id="txtDorsal" layoutX="254.0" layoutY="182.0" />
+      <Label layoutX="47.0" layoutY="40.0" prefHeight="17.0" prefWidth="87.0" text="Nombre" />
+      <Label layoutX="254.0" layoutY="40.0" prefHeight="17.0" prefWidth="87.0" text="Apellidos" />
+      <Label layoutX="47.0" layoutY="100.0" prefHeight="17.0" prefWidth="87.0" text="Edad" />
+      <Label layoutX="254.0" layoutY="100.0" prefHeight="17.0" prefWidth="87.0" text="Club" />
+      <Label layoutX="47.0" layoutY="160.0" prefHeight="17.0" prefWidth="87.0" text="Posición" />
+      <Label layoutX="254.0" layoutY="160.0" prefHeight="17.0" prefWidth="87.0" text="Dorsal" />
+      <Button fx:id="btnInsertar" focusTraversable="false" layoutX="117.0" layoutY="245.0" mnemonicParsing="false" onAction="#onBtnAddClick" prefHeight="40.0" prefWidth="100.0" text="INSERTAR">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Button fx:id="btnCancelar" focusTraversable="false" layoutX="243.0" layoutY="245.0" mnemonicParsing="false" onAction="#onBtnCancelClick" prefHeight="40.0" prefWidth="100.0" text="CANCELAR">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+   </children>
+</AnchorPane>
